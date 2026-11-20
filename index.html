@@ -536,9 +536,17 @@
     <h2 class="panel-title">Zmiany w planie</h2>
     <div class="chg-stamp">
       <span class="ver">Wersja bieżąca</span>
-      <span>Aktualizacja: <b>09.11.2026</b> — nowa wersja planu; zmiany dotyczą wyłącznie zjazdów 3–9 (zjazdy 1–2 zachowane jako odbyte).</span>
+      <span>Aktualizacja: <b>20.11.2026</b> — nowa wersja planu; zmiany dotyczą wyłącznie zjazdów 4–9 (zjazdy 1–3 zachowane jako odbyte).</span>
     </div>
     <div class="changes">
+      <div class="chg-group">
+        <h3><span class="cbadge" style="background:#0ea5e9"></span>Aktualizacja — 20.11.2026 (nowa wersja planu)</h3>
+        <ul>
+          <li><b>Sobota:</b> usunięto <b>Pedagogikę specjalną — wykład</b> w sobotę o 8.00 dla zjazdu 9; wykład <b>Dydaktyki przedmiotowej</b> zjazdu 5 wydłużony do pełnego bloku <b>11.30–15.00</b> (zjazd 8 nadal 11.30–13.00); <b>Pedagogika specjalna — wykład</b> o 15.15–18.30 przeniesiona ze zjazdu 4 na <b>zjazdy 6 i 9</b>.</li>
+          <li><b>Doprecyzowanie godzin:</b> Pedagogika specjalna — wykład na zjeździe 6 odbywa się w godz. <b>12.30–14.00</b> (informacja w tooltipie karty).</li>
+          <li><b>Niedziela bez zmian</b> — siatka zjazdów 4–9 zgodna z nową wersją planu.</li>
+        </ul>
+      </div>
       <div class="chg-group">
         <h3><span class="cbadge" style="background:#f59e0b"></span>Aktualizacja — 09.11.2026</h3>
         <ul>
@@ -678,14 +686,14 @@ const SLOTS = {
 const CLASSES = {
   sobota: [
     { slot: 0, title: "Zaburzenia psychospołeczne i rozwojowe", full: "Zaburzenia psychospołeczne i rozwojowe u dzieci i młodzieży — wykład", form: "wykład", hrs: "10 godz. · 4 ECTS", ects: "ZO", lect: "dr M. Dubis", cls: "s-zaburzenia", zj: [2,8] },
-    { slot: 0, title: "Pedagogika specjalna — wykład", full: "Pedagogika specjalna i wczesna interwencja — wykład", form: "wykład", hrs: "10 godz. · 5 ECTS", ects: "E", lect: "dr hab. Dycht", cls: "s-pedspec", zj: [9] },
     { slot: 1, title: "Zaburzenia psychospołeczne i rozwojowe", full: "Zaburzenia psychospołeczne i rozwojowe u dzieci i młodzieży — wykład", form: "wykład", hrs: "10 godz. · 4 ECTS", ects: "ZO", lect: "dr M. Dubis", cls: "s-zaburzenia", zj: [2,8] },
-    { slot: 2, title: "Pedagogika specjalna — wykład", full: "Pedagogika specjalna i wczesna interwencja — wykład", form: "wykład", hrs: "10 godz. · 5 ECTS", ects: "E", lect: "dr hab. Dycht", cls: "s-pedspec", zj: [6] },
+    { slot: 2, title: "Pedagogika specjalna — wykład", full: "Pedagogika specjalna i wczesna interwencja — wykład", form: "wykład", hrs: "10 godz. · 5 ECTS", ects: "E", lect: "dr hab. Dycht", cls: "s-pedspec", note: "zjazd VI w godz. 12.30–14.00", zj: [6] },
     { slot: 2, title: "Zaburzenia psychospołeczne i rozwojowe", full: "Zaburzenia psychospołeczne i rozwojowe u dzieci i młodzieży — wykład", form: "wykład", hrs: "10 godz. · 4 ECTS", ects: "ZO", lect: "dr M. Dubis", cls: "s-zaburzenia", zj: [3] },
     { slot: 2, title: "Dydaktyka przedmiotowa", full: "Dydaktyka przedmiotowa — wykład", form: "wykład", hrs: "10 godz. · 6 ECTS", ects: "ZO", lect: "dr M. Gerung", cls: "s-dydaktyka", zj: [5,8] },
-    { slot: 3, title: "Pedagogika specjalna — wykład", full: "Pedagogika specjalna i wczesna interwencja — wykład", form: "wykład", hrs: "10 godz. · 5 ECTS", ects: "E", lect: "dr hab. Dycht", cls: "s-pedspec", zj: [6] },
-    { slot: 4, title: "Pedagogika specjalna — wykład", full: "Pedagogika specjalna i wczesna interwencja — wykład", form: "wykład", hrs: "10 godz. · 5 ECTS", ects: "E", lect: "dr hab. Dycht", cls: "s-pedspec", zj: [4] },
-    { slot: 5, title: "Pedagogika specjalna — wykład", full: "Pedagogika specjalna i wczesna interwencja — wykład", form: "wykład", hrs: "10 godz. · 5 ECTS", ects: "E", lect: "dr hab. Dycht", cls: "s-pedspec", zj: [4] },
+    { slot: 3, title: "Pedagogika specjalna — wykład", full: "Pedagogika specjalna i wczesna interwencja — wykład", form: "wykład", hrs: "10 godz. · 5 ECTS", ects: "E", lect: "dr hab. Dycht", cls: "s-pedspec", note: "zjazd VI w godz. 12.30–14.00", zj: [6] },
+    { slot: 3, title: "Dydaktyka przedmiotowa", full: "Dydaktyka przedmiotowa — wykład", form: "wykład", hrs: "10 godz. · 6 ECTS", ects: "ZO", lect: "dr M. Gerung", cls: "s-dydaktyka", zj: [5] },
+    { slot: 4, title: "Pedagogika specjalna — wykład", full: "Pedagogika specjalna i wczesna interwencja — wykład", form: "wykład", hrs: "10 godz. · 5 ECTS", ects: "E", lect: "dr hab. Dycht", cls: "s-pedspec", zj: [6,9] },
+    { slot: 5, title: "Pedagogika specjalna — wykład", full: "Pedagogika specjalna i wczesna interwencja — wykład", form: "wykład", hrs: "10 godz. · 5 ECTS", ects: "E", lect: "dr hab. Dycht", cls: "s-pedspec", zj: [6,9] },
   ],
   niedziela: [
     { slot: 0, title: "Pedagogika specjalna — ćwiczenia", full: "Pedagogika specjalna i wczesna interwencja — ćwiczenia", form: "ćwiczenia", hrs: "10 godz. · 5 ECTS", ects: "E", lect: "mgr M. Ochnio", cls: "s-pedspec", zj: [2,5] },
