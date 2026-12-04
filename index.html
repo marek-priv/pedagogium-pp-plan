@@ -536,9 +536,15 @@
     <h2 class="panel-title">Zmiany w planie</h2>
     <div class="chg-stamp">
       <span class="ver">Wersja bieżąca</span>
-      <span>Aktualizacja: <b>20.11.2026</b> — nowa wersja planu; zmiany dotyczą wyłącznie zjazdów 4–9 (zjazdy 1–3 zachowane jako odbyte).</span>
+      <span>Aktualizacja: <b>04.12.2026</b> — usunięto Pracę dyplomową z planu i zaliczeń.</span>
     </div>
     <div class="changes">
+      <div class="chg-group">
+        <h3><span class="cbadge" style="background:#9333ea"></span>Aktualizacja — 04.12.2026</h3>
+        <ul>
+          <li><b>Praca dyplomowa — ćwiczenia</b> usunięta <b class="chg-del">z całego planu</b>: wszystkie wpisy niedzielne (zjazdy 3, 4 i 7) oraz wiersz w zakładce Zaliczenia. Przedmiot zniknął też z listy egzaminów w notce „Formy zaliczenia".</li>
+        </ul>
+      </div>
       <div class="chg-group">
         <h3><span class="cbadge" style="background:#0ea5e9"></span>Aktualizacja — 20.11.2026 (nowa wersja planu)</h3>
         <ul>
@@ -634,7 +640,7 @@
     <div class="note">
       <h3>Formy zaliczenia</h3>
       <ul>
-        <li><b>E — egzamin:</b> Pedagogika specjalna i wczesna interwencja (wyk. i ćw.), Praca dyplomowa.</li>
+        <li><b>E — egzamin:</b> Pedagogika specjalna i wczesna interwencja (wyk. i ćw.).</li>
         <li><b>ZO — zaliczenie z oceną:</b> Zaburzenia psychospołeczne i rozwojowe, Dydaktyka przedmiotowa (wyk. i ćw.), Animacja środowiskowa, Metodyka wychowania i aktywizacja.</li>
       </ul>
     </div>
@@ -697,26 +703,19 @@ const CLASSES = {
   ],
   niedziela: [
     { slot: 0, title: "Pedagogika specjalna — ćwiczenia", full: "Pedagogika specjalna i wczesna interwencja — ćwiczenia", form: "ćwiczenia", hrs: "10 godz. · 5 ECTS", ects: "E", lect: "mgr M. Ochnio", cls: "s-pedspec", zj: [2,5] },
-    { slot: 0, title: "Praca dyplomowa", full: "Praca dyplomowa — ćwiczenia", form: "ćwiczenia", hrs: "10 godz. · 1 ECTS", ects: "E", lect: "dr A. Cwer", cls: "s-praca", zj: [4,7] },
     { slot: 0, title: "Dydaktyka przedmiotowa — ćwiczenia", full: "Dydaktyka przedmiotowa — ćwiczenia", form: "ćwiczenia", hrs: "20 godz. · 6 ECTS", ects: "ZO", lect: "mgr A. Sikorska", cls: "s-dydaktyka", zj: [6,8,9] },
     { slot: 1, title: "Pedagogika specjalna — ćwiczenia", full: "Pedagogika specjalna i wczesna interwencja — ćwiczenia", form: "ćwiczenia", hrs: "10 godz. · 5 ECTS", ects: "E", lect: "mgr M. Ochnio", cls: "s-pedspec", zj: [2,5] },
-    { slot: 1, title: "Praca dyplomowa", full: "Praca dyplomowa — ćwiczenia", form: "ćwiczenia", hrs: "10 godz. · 1 ECTS", ects: "E", lect: "dr A. Cwer", cls: "s-praca", zj: [4,7] },
     { slot: 1, title: "Dydaktyka przedmiotowa — ćwiczenia", full: "Dydaktyka przedmiotowa — ćwiczenia", form: "ćwiczenia", hrs: "20 godz. · 6 ECTS", ects: "ZO", lect: "mgr A. Sikorska", cls: "s-dydaktyka", zj: [6,8,9] },
-    { slot: 2, title: "Praca dyplomowa", full: "Praca dyplomowa — ćwiczenia", form: "ćwiczenia", hrs: "10 godz. · 1 ECTS", ects: "E", lect: "dr A. Cwer", cls: "s-praca", zj: [4] },
     { slot: 2, title: "Dydaktyka przedmiotowa — ćwiczenia", full: "Dydaktyka przedmiotowa — ćwiczenia", form: "ćwiczenia", hrs: "20 godz. · 6 ECTS", ects: "ZO", lect: "mgr A. Sikorska", cls: "s-dydaktyka", zj: [6,8,9] },
     { slot: 3, title: "Animacja środowiskowa", full: "Animacja środowiskowa — ćwiczenia", form: "ćwiczenia", hrs: "10 godz. · 4 ECTS", ects: "ZO", lect: "mgr K. Wyszomirska", cls: "s-animacja", zj: [3] },
-    { slot: 3, title: "Praca dyplomowa", full: "Praca dyplomowa — ćwiczenia", form: "ćwiczenia", hrs: "10 godz. · 1 ECTS", ects: "E", lect: "dr A. Cwer", cls: "s-praca", zj: [4] },
     { slot: 3, title: "Dydaktyka przedmiotowa — ćwiczenia", full: "Dydaktyka przedmiotowa — ćwiczenia", form: "ćwiczenia", hrs: "20 godz. · 6 ECTS", ects: "ZO", lect: "mgr A. Sikorska", cls: "s-dydaktyka", zj: [6,8,9] },
     { slot: 3, title: "Pedagogika specjalna — ćwiczenia", full: "Pedagogika specjalna i wczesna interwencja — ćwiczenia", form: "ćwiczenia", hrs: "10 godz. · 5 ECTS", ects: "E", lect: "mgr M. Ochnio", cls: "s-pedspec", zj: [7] },
     { slot: 4, title: "Animacja środowiskowa", full: "Animacja środowiskowa — ćwiczenia", form: "ćwiczenia", hrs: "10 godz. · 4 ECTS", ects: "ZO", lect: "mgr K. Wyszomirska", cls: "s-animacja", zj: [2,5] },
-    { slot: 4, title: "Praca dyplomowa", full: "Praca dyplomowa — ćwiczenia", form: "ćwiczenia", hrs: "10 godz. · 1 ECTS", ects: "E", lect: "dr A. Cwer", cls: "s-praca", zj: [4] },
     { slot: 4, title: "Dydaktyka przedmiotowa", full: "Dydaktyka przedmiotowa — wykład", form: "wykład", hrs: "10 godz. · 6 ECTS", ects: "ZO", lect: "dr M. Gerung · prof. M. Gejdos", cls: "s-dydaktyka", zj: [3] },
     { slot: 4, title: "Metodyka wychowania i aktywizacja", full: "Metodyka wychowania oraz aktywizacja dzieci i młodzieży — ćwiczenia", form: "ćwiczenia", hrs: "20 godz. · 5 ECTS", ects: "ZO", lect: "mgr A. Sikorska", cls: "s-metodyka", zj: [6,7,8,9] },
     { slot: 5, title: "Animacja środowiskowa", full: "Animacja środowiskowa — ćwiczenia", form: "ćwiczenia", hrs: "10 godz. · 4 ECTS", ects: "ZO", lect: "mgr K. Wyszomirska", cls: "s-animacja", zj: [2,5] },
-    { slot: 5, title: "Praca dyplomowa", full: "Praca dyplomowa — ćwiczenia", form: "ćwiczenia", hrs: "10 godz. · 1 ECTS", ects: "E", lect: "dr A. Cwer", cls: "s-praca", zj: [4] },
     { slot: 5, title: "Dydaktyka przedmiotowa", full: "Dydaktyka przedmiotowa — wykład", form: "wykład", hrs: "10 godz. · 6 ECTS", ects: "ZO", lect: "dr M. Gerung · prof. M. Gejdos", cls: "s-dydaktyka", zj: [3] },
     { slot: 5, title: "Metodyka wychowania i aktywizacja", full: "Metodyka wychowania oraz aktywizacja dzieci i młodzieży — ćwiczenia", form: "ćwiczenia", hrs: "20 godz. · 5 ECTS", ects: "ZO", lect: "mgr A. Sikorska", cls: "s-metodyka", zj: [6,7,8,9] },
-    { slot: 6, title: "Praca dyplomowa", full: "Praca dyplomowa — ćwiczenia", note: "pozostałe terminy spotkań do ustalenia z Promotorem", form: "ćwiczenia", hrs: "10 godz. · 1 ECTS", ects: "E", lect: "dr A. Cwer", cls: "s-praca", zj: [3], star: true },
     { slot: 6, title: "Metodyka wychowania i aktywizacja", full: "Metodyka wychowania oraz aktywizacja dzieci i młodzieży — ćwiczenia", form: "ćwiczenia", hrs: "20 godz. · 5 ECTS", ects: "ZO", lect: "mgr A. Sikorska", cls: "s-metodyka", zj: [6,7] },
   ],
 };
@@ -728,8 +727,6 @@ const SUBJECTS = [
   { name: "Pedagogika specjalna i wczesna interwencja — wykład", form: "wykład", hrs: "10 godz.", ects: "5 ECTS · E", lect: "dr hab. Dycht", cls: "s-pedspec", zal: "egz" },
   { name: "Pedagogika specjalna i wczesna interwencja — ćwiczenia", form: "ćwiczenia", hrs: "10 godz.", ects: "5 ECTS · E", lect: "mgr M. Ochnio", cls: "s-pedspec", zal: "egz",
     zalDet: "<b>Praca na zajęciach</b> w 5–7 osobowych grupach." },
-  { name: "Praca dyplomowa — ćwiczenia", form: "ćwiczenia", hrs: "10 godz.", ects: "1 ECTS · E", lect: "dr A. Cwer", cls: "s-praca", zal: "egz",
-    zalDet: "W planie ujęto jedno spotkanie w siatce — <b>pozostałe terminy spotkań do ustalenia z Promotorem</b>." },
   { name: "Dydaktyka przedmiotowa — ćwiczenia", form: "ćwiczenia", hrs: "20 godz.", ects: "6 ECTS · ZO", lect: "mgr A. Sikorska", cls: "s-dydaktyka", zal: "zo" },
   { name: "Animacja środowiskowa — ćwiczenia", form: "ćwiczenia", hrs: "10 godz.", ects: "4 ECTS · ZO", lect: "mgr K. Wyszomirska", cls: "s-animacja", zal: "zo",
     zalDet: "<b>Obecność na zajęciach</b> + <b>recenzja filmu</b> (otrzymamy link przed zjazdem nr 3)." },
